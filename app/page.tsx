@@ -6,7 +6,7 @@ import type { User } from "@supabase/supabase-js";
 type Product={id:string,seller_id:string,title:string,description:string,category:string,price_kzt:number,tech_stack:string|null,file_path:string|null,file_name:string|null,status:string,created_at:string};
 type Order={id:string,product_id:string,seller_id:string,amount_kzt:number,status:string,created_at:string};
 const categories=["Telegram-боты","Исходный код","Сайты и шаблоны","Скрипты и утилиты","Услуги разработки"];
-const wa=(process.env.NEXT_PUBLIC_PAYMENT_WHATSAPP||"").replace(/\\D/g,"");
+const wa=(process.env.NEXT_PUBLIC_PAYMENT_WHATSAPP||"").replace(/\D/g,"");
 const money=(n:number)=>Number(n).toLocaleString("ru-RU")+" ₸";
 export default function Home(){
  const db=getSupabase(); const [user,setUser]=useState<User|null>(null); const [products,setProducts]=useState<Product[]>([]); const [orders,setOrders]=useState<Order[]>([]);
