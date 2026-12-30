@@ -1,5 +1,5 @@
 {
-  "name": "dreven",
+  "name": "devora-marketplace",
   "version": "1.0.0",
   "private": true,
   "scripts": {
@@ -22,5 +22,5 @@
     "eslint": "^9",
     "eslint-config-next": "15.5.3"
   },
-  "description": "Древень — игровое сообщество и Telegram Mini App"
+  "description": "DEVORA — цифровой маркетплейс Telegram-ботов, исходного кода и услуг разработки"
 }

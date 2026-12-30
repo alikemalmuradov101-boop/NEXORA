@@ -1,21 +1,10 @@
 import type { Metadata } from "next";
-import Script from "next/script";
-
+import "./globals.css";
 export const metadata: Metadata = {
-  title: "Древень — игровое сообщество",
-  description: "Древень — место для игроков, общения и совместных приключений.",
-  applicationName: "Древень",
-  keywords: ["Древень", "игры", "сообщество", "геймеры", "чат"],
+  title: "DEVORA — маркетплейс цифровых продуктов",
+  description: "Покупай и продавай Telegram-ботов, исходный код, скрипты и цифровые решения.",
+  applicationName: "DEVORA",
 };
-
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  return (
-    <html lang="ru">
-      <body style={{ margin: 0 }}><Script src="https://telegram.org/js/telegram-web-app.js?64" strategy="beforeInteractive" />{children}</body>
-    </html>
-  );
+export default function RootLayout({children}:{children:React.ReactNode}) {
+  return <html lang="ru"><body>{children}</body></html>;
 }
